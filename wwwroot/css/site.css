@@ -1,0 +1,476 @@
+html {
+  font-size: 14px;
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+footer {
+    padding: 10px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 5.4em;
+    font-family: "Libre Baskerville", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+h2 {
+    font-family: "Libre Baskerville", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h3 {
+    font-family: "Libre Baskerville", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h4 {
+    font-family: "Libre Baskerville", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+p {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.bg-astral {
+    background-color: #3A6EA5;
+}
+
+.text-white {
+    color: #EBEBEB;
+}
+
+.bg-gallery {
+    background-color: #EBEBEB;
+}
+
+.bg-blaze {
+    background-color: #FF6700;
+}
+
+.navbar-logo {
+    width: 12em;
+    height: 100%;
+    margin: 0 2em 0 2em;
+}
+
+.center-navbar {
+    justify-content: center;
+    align-items: center;
+}
+
+.align-navbar-buttons {
+    margin: 1.5em 2em 0 2em;
+    font-size: 1.2em;
+}
+
+.title_banner {
+    background-image: url('../images/studyspacebannerimage.jpg');
+    height: 25em;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: 100% 25em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 0;
+}
+
+.title_banner_text {
+    width: 100%;
+    height: 25em;
+    background-color: #00000050;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FFFFFF;
+    flex-direction:column;
+}
+
+.elevator_row {
+    /*background-color: #3A6EA5;*/
+    padding: 2em 4em 2em 4em;
+}
+
+.subject_container {
+    margin: 2em;
+    padding: 1em 0 2em 0;
+    border-radius: .3em;
+}
+
+.subject-container-story {
+    margin: 2em;
+    padding: 1em 0 2em 0;
+    border-radius: .3em;
+    width: 30em;
+    height: 10em;
+
+}
+
+.subject_row {
+    display: flex;
+    justify-content: space-around;
+}
+
+.subject_title_container {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    height: 55%;
+}
+
+.subject_title {
+    color: #FFFFFF;
+    font-size: 2em;
+}
+
+.row_title {
+    display: flex;
+    justify-content: center;
+    margin: 2em 0 1em 0;
+}
+
+.spaces_carousel_images {
+    width: 30em;
+    height: 30em;
+    border-radius: .3em;
+}
+
+.study-room-carousel {
+    display: flex;
+    justify-content: end;
+}
+
+.study-spaces-container {
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+
+.study-spaces-columns {
+    margin: 1em 2em 1em 2em;
+    width: 30em;
+    height: 30em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.icon-format {
+    width: 3em;
+    height: 100%;
+}
+
+.icon-container-format {
+    text-align: center;
+}
+
+.membership-table-format {
+    width: 80%;
+    border-radius: .3em;
+}
+
+.services-buttons {
+    width: 10em;
+}
+
+.sercives-button-column {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+.services-text-column {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.footer-format {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.footer-logo {
+    width: 7em;
+    height: 7em;
+}
+
+.about-title-banner {
+    background-image: url('../images/teampiccrop2.jpg');
+    height: 25em;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: 100% 25em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 0;
+}
+
+.our-start-banner {
+    background-image: url('../images/learningloftbuilding.jpg');
+    height: 20em;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: 100% 20em;
+    border-radius: .3em;
+}
+
+.our-start-container {
+    border-radius: .3em;
+    height: 20em;
+    text-align: center;
+    padding: 1em;
+    background-color: #00000088;
+    color: #ffffff;
+}
+
+.goals-container {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.goals-circles {
+    height: 20em;
+    width: 20em;
+    border-radius: 10em;
+    background-color: #3A6EA5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1em;
+}
+
+.member-image {
+    height: 10em;
+    width: 10em;
+    border-radius: 10em;
+    margin-right: 1em;
+}
+
+.our-team-cards {
+    display: flex;
+    align-items: center;
+    padding: 1em 2em 1em 2em;
+    border-radius: .3em;
+}
+
+.schedule-appointment-link {
+    color: #FF6700;
+    text-decoration: underline;
+    display: flex;
+    justify-content: end;
+}
+
+.schedule-appointment-link-cont {
+    text-decoration: none;
+    color: black;
+    display: flex;
+}
+.schedule-appointment-link-cont:hover {
+    color: black;
+}
+
+.team-pictures {
+    height: 20em;
+    width: 30em;
+    border-radius: .3em;
+}
+
+.services-title-banner {
+    background-image: url('../images/servicesbannercrop.jpg');
+    height: 25em;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: 100% 25em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 0;
+}
+
+.accout-text {
+    text-align: center;
+    font-size: 2em;
+    margin: 2em 0 2em 0;
+}
+
+.account-ptext {
+    display: flex;
+    justify-content: space-around;
+    align-items: end;
+}
+
+.subject-pictures {
+    height: 30em;
+    width: 100%;
+    border-radius: .3em;
+}
+
+.align-right {
+    text-align: end;
+    padding-right: 1em;
+}
+
+.courses-title-banner {
+    background-image: url('../images/learningloftlobby.jpg');
+    height: 25em;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: 100% 25em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 0;
+}
+
+.membership-title-banner {
+    background-image: url('../images/learningloftinside.jpg');
+    height: 25em;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: 100% 25em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 0;
+}
+
+.account-button-align {
+    text-align: end;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #ffffff;
+    background-color: #00000088;
+    padding: 0 2em 0 2em;
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+
+    .banner-logo-sm {
+        display: none;
+    }
+
+    .hide-small-study-space {
+        display: none;
+    }
+}
+
+/* When Small */
+@media (max-width: 768px) {
+    .banner-logo-lg {
+        display: none;
+    }
+
+    .navbar-center-sm {
+        display: flex;
+        justify-content: center !important;
+        align-items: center;
+    }
+
+    .navbar-align {
+        display: flex;
+        justify-content: start;
+    }
+
+    .subject_row {
+        display: inline-block;
+    }
+
+    .subject_container {
+        margin: 1em;
+        text-align: center;
+    }
+
+    .hide-large-study-space {
+        display: none;
+    }
+
+    .study-spaces-container {
+        flex-direction: column;
+    }
+
+    .spaces_carousel_images {
+        width: 25em;
+        height: 25em;
+    }
+
+    .study-spaces-columns {
+        width: 25em;
+        height: 25em;
+    }
+
+    .membership-table-format {
+        width: 90%;
+    }
+
+    .sercives-button-column {
+        justify-content: center;
+    }
+
+    .services-text-column {
+        text-align: center;
+    }
+
+    .title_banner_text {
+        text-align: center;
+        font-size: .7em;
+    }
+
+    .goals-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .our-team-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .schedule-appointment-link-cont {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .our-start-container {
+        padding: .7em;
+    }
+
+    .about-video-size {
+        width: 25em;
+        height: 100%;
+    }
+}

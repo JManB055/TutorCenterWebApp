@@ -1,0 +1,340 @@
+﻿@page
+@model WyckoffJoshuaSprint3.Pages.AboutModel
+@{
+    ViewData["Title"] = "The Learning Loft - About";
+}
+
+@* Row 1: Title Banner*@
+<div class="row">
+    <div class="col-sm-12">
+        <div class="about-title-banner">
+            <div class="title_banner_text">
+                <h1>About Us</h1>
+            </div>
+        </div>
+    </div>
+</div>
+
+@* Row 1.5: Video *@
+<h2 class="row_title">A Message From Our Team: </h2>
+<div class="study-spaces-container">
+    <video controls="controls" class="about-video-size">
+        <source src="~/videos/tour%20of%20the%20learning%20loft.mp4" type="video/mp4" />
+    </video>
+</div>
+
+@* Row 2: Who We Are *@
+<div class="subject_container">
+    <h2 class="row_title">Who We Are</h2>
+    <p>
+        The Learning Loft is a student-led initiative born from a shared passion for learning and a desire to create a supportive environment for all students.
+        Founded by a group of dedicated students who themselves experienced the challenges of navigating academic life, The Learning Loft aims to provide a
+        welcoming space for students to connect, collaborate, and thrive. Our team of passionate tutors, all fellow students, bring a unique blend of academic expertise
+        and real-world experience to guide and support our peers.
+        We believe that learning is a journey best shared, and we're committed to fostering a community where everyone feels empowered to reach their full potential.
+    </p>
+    <div class="align-right">
+        <a href="/Membership">Join Now ></a>
+    </div>
+
+</div>
+
+@* Row 3: Our Start *@
+
+<div class="subject_container bg-astral">
+    <h2 class="text-white row_title">Our Start</h2>
+    <div class="container our-start-banner">
+        <div class="row">
+            <div class="offset-sm-8 col-sm-4">
+                <div class="services-text-column">
+                    <div class="container our-start-container">
+                        <p>
+                            The Learning Loft was born from a simple desire to help students succeed.
+                            A group of students, tired of cramped study spaces and the isolation of solo learning, came together to transform a vacant loft into a vibrant learning hub.
+                            They envisioned a space where students could connect, collaborate, and conquer their academic challenges together.
+                            The Learning Loft's journey began with a shared vision and a commitment to fostering a supportive community where everyone feels empowered to reach their full potential.
+                        </p>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+</div>
+
+@* Row 4: Our Goals *@
+<div class="subject_container">
+    <h2 class="row_title">Goals</h2>
+    <div class="goals-container">
+        <div class="goals-circles text-white">
+            <p>
+                The Learning Loft strives to make high-quality tutoring and study resources available to all students, regardless of their financial situation.
+            </p>
+        </div>
+        <div class="goals-circles text-white">
+            <p>
+                The Learning Loft encourages students to connect, share ideas, and support each other's academic journeys.
+            </p>
+        </div>
+        <div class="goals-circles text-white">
+            <p>
+                The Learning Loft equips students with the skills and resources they need to succeed academically and beyond.
+            </p>
+        </div>
+    </div>
+</div>
+
+@* Row 5: Our Team*@
+<div class="bg-astral subject_container">
+    <h2 class="row_title text-white">Our Team</h2>
+    <div>
+        @* Math Team *@
+        <h3 class="container text-white mt-5">Math:</h3>
+        <!-- Carousel -->
+        <div id="mathTeam" class="carousel slide" data-bs-ride="carousel">
+
+            <!-- Indicators/dots -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#mathTeam" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#mathTeam" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#mathTeam" data-bs-slide-to="2"></button>
+            </div>
+
+            <!-- The slideshow/carousel -->
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="container bg-gallery our-team-cards">
+                        <a class="schedule-appointment-link-cont" href="/Services">
+                            <img src="~/images/member1.jpg" class="member-image" />
+                            <div class="pt-4">
+                                <h4>Emily Smith</h4>
+                                <p>
+                                    Emily is a passionate math tutor who thrives on helping students unlock their potential.
+                                    With a deep understanding of College Algebra, Calculus, and Linear Algebra, she breaks down
+                                    complex concepts into manageable steps, making them easier to grasp.
+                                    Emily believes that everyone can succeed in math with the right guidance and support.
+                                </p>
+                                <p class="schedule-appointment-link">Schedule Appointment ></p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="container bg-gallery our-team-cards">
+                        <a class="schedule-appointment-link-cont" href="/Services">
+                            <img src="~/images/member2.jpg" class="member-image" />
+                            <div class="pt-4">
+                                <h4>James Doe</h4>
+                                <p>
+                                    James is a dedicated tutor who enjoys guiding students through the intricacies of mathematics.
+                                    His expertise in College Algebra, Linear Algebra, and Discrete Mathematics allows him to provide
+                                    clear explanations and effective problem-solving strategies. James is committed to fostering a
+                                    positive
+                                    learning environment where students can confidently explore the world of math.
+                                </p>
+                                <p class="schedule-appointment-link">Schedule Appointment ></p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="container bg-gallery our-team-cards">
+                        <a class="schedule-appointment-link-cont" href="/Services">
+                            <img src="~/images/member3.jpg" class="member-image" />
+                            <div class="pt-4">
+                                <h4>Sophia Johnson</h4>
+                                <p>
+                                    Sophia is a compassionate and enthusiastic tutor who believes that math can be both
+                                    challenging and rewarding. She excels at teaching College Algebra, Calculus, Linear Algebra,
+                                    and Discrete Mathematics, and she is always eager to help students build their confidence and
+                                    understanding.
+                                    Sophia's goal is to make math accessible and enjoyable for everyone.
+                                </p>
+                                <p class="schedule-appointment-link">Schedule Appointment ></p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Left and right controls/icons -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#mathTeam" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#mathTeam" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+        @* English Team *@
+        <h3 class="container text-white mt-5">English:</h3>
+        <!-- Carousel -->
+        <div id="englishTeam" class="carousel slide" data-bs-ride="carousel">
+
+            <!-- Indicators/dots -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#englishTeam" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#englishTeam" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#englishTeam" data-bs-slide-to="2"></button>
+            </div>
+
+            <!-- The slideshow/carousel -->
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="container bg-gallery our-team-cards">
+                        <a class="schedule-appointment-link-cont" href="/Services">
+                            <img src="~/images/member4.jpg" class="member-image" />
+                            <div class="pt-4">
+                                <h4>Olivia Jones</h4>
+                                <p>
+                                    Olivia is a creative and engaging tutor who loves to help students develop their writing
+                                    and communication skills. With a background in Literature Analysis, Creative Writing,
+                                    and Public Speaking, she brings a unique perspective to her tutoring sessions,
+                                    encouraging students to express themselves with confidence and clarity.
+                                </p>
+                                <p class="schedule-appointment-link">Schedule Appointment ></p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="container bg-gallery our-team-cards">
+                        <a class="schedule-appointment-link-cont" href="/Services">
+                            <img src="~/images/member5.jpg" class="member-image" />
+                            <div class="pt-4">
+                                <h4>Liam Williams</h4>
+                                <p>
+                                    Liam is a talented writer and tutor who is passionate about inspiring creativity in others.
+                                    He specializes in Creative Writing and Public Speaking, and he enjoys helping students
+                                    find their voice and express their ideas with impact.
+                                    Liam believes that writing and speaking are powerful tools for self-expression and connection.
+                                </p>
+                                <p class="schedule-appointment-link">Schedule Appointment ></p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="container bg-gallery our-team-cards">
+                        <a class="schedule-appointment-link-cont" href="/Services">
+                            <img src="~/images/member6.jpg" class="member-image" />
+                            <div class="pt-4">
+                                <h4>Emma Brown</h4>
+                                <p>
+                                    Emma is a skilled tutor who is dedicated to helping students master the art of
+                                    language and communication. She excels in Literature Analysis, Creative Writing,
+                                    Grammar and Communication, and Public Speaking, and she is committed to providing
+                                    students with the tools and strategies they need to succeed in their academic and
+                                    professional endeavors.
+                                </p>
+                                <p class="schedule-appointment-link">Schedule Appointment ></p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Left and right controls/icons -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#englishTeam" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#englishTeam" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+        @* Tech Team *@
+        <h3 class="container text-white mt-5">Technology:</h3>
+        <!-- Carousel -->
+        <div id="techTeam" class="carousel slide" data-bs-ride="carousel">
+
+            <!-- Indicators/dots -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#techTeam" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#techTeam" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#techTeam" data-bs-slide-to="2"></button>
+            </div>
+
+            <!-- The slideshow/carousel -->
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="container bg-gallery our-team-cards">
+                        <a class="schedule-appointment-link-cont" href="/Services">
+                            <img src="~/images/member8.jpg" class="member-image" />
+                            <div class="pt-4">
+                                <h4>Michael Jackson</h4>
+                                <p>
+                                    Michael is a tech-savvy tutor who is passionate about helping students explore the exciting
+                                    world of technology. His expertise in Web Development and Cyber Security allows him to provide
+                                    practical guidance and hands-on experience.
+                                    Michael believes that technology has the power to empower individuals and shape the future.
+                                </p>
+                                <p class="schedule-appointment-link">Schedule Appointment ></p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="container bg-gallery our-team-cards">
+                        <a class="schedule-appointment-link-cont" href="/Services">
+                            <img src="~/images/member9.jpg" class="member-image" />
+                            <div class="pt-4">
+                                <h4>Jessica Terrell</h4>
+                                <p>
+                                    Jessica is a coding enthusiast who loves to share her passion for Computer Programming and
+                                    Data Science with others. She is a patient and supportive tutor who is committed to helping
+                                    students develop their coding skills and problem-solving abilities. Jessica
+                                    believes that coding is a valuable skill that can open doors to exciting career opportunities.
+                                </p>
+                                <p class="schedule-appointment-link">Schedule Appointment ></p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="container bg-gallery our-team-cards">
+                        <a class="schedule-appointment-link-cont" href="/Services">
+                            <img src="~/images/member10.jpg" class="member-image" />
+                            <div class="pt-4">
+                                <h4>David Lee</h4>
+                                <p>
+                                    David is a versatile tutor who is well-versed in Computer Programming, Web Development,
+                                    and Data Science. He enjoys helping students develop their technical skills and explore
+                                    the latest advancements in the field.
+                                    David believes that technology is a powerful tool for innovation and progress.
+                                </p>
+                                <p class="schedule-appointment-link">Schedule Appointment ></p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="container bg-gallery our-team-cards">
+                        <a class="schedule-appointment-link-cont" href="/Services">
+                            <img src="~/images/member11.jpg" class="member-image" />
+                            <div class="pt-4">
+                                <h4>Ava Sherman</h4>
+                                <p>
+                                    Ava is a tech-savvy tutor who is passionate about helping students understand the
+                                    intricacies of Web Development, Cybersecurity, and Data Science. She is committed to
+                                    providing students with the knowledge and skills they need to thrive in the digital age.
+                                    Ava believes that technology has the potential to empower individuals and shape the future.
+                                </p>
+                                <p class="schedule-appointment-link">Schedule Appointment ></p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Left and right controls/icons -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#techTeam" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#techTeam" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </div>
+</div>

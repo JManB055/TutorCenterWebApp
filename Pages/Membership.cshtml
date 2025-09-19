@@ -1,0 +1,293 @@
+﻿@page
+@model WyckoffJoshuaSprint3.Pages.MembershipModel
+@{
+    ViewData["Title"] = "The Learning Loft - Membership";
+}
+
+@* Membership Options Table *@
+@* Large Screen Table *@
+<div class="hide-large-study-space">
+    <div class="bg-astral text-white subject_container">
+        <h2 class="row_title">Membership Options</h2>
+
+        <div class="container membership-table-format bg-gallery">
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th></th>
+                        <th class="icon-container-format">Basic</th>
+                        <th class="icon-container-format">Standard</th>
+                        <th class="icon-container-format">Premium</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>24/7 Access</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>On-Demand Tutoring at Hours</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Scheduled Sessions</td>
+                        <td class="icon-container-format">
+
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                            <p>2/Month</p>
+                        </td>
+                        <td class="icon-container-format">
+
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                            <p>4/Month</p>
+                        </td>
+                        <td class="icon-container-format">
+
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                            <p>8/Month</p>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Study Workshop Access</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/cross.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Virtual Tutoring</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/cross.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Priority Booking</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/cross.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/cross.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Full Access to Study Materials</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/cross.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/cross.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Cost</td>
+                        <td class="icon-container-format">
+                            <p>$29/Month</p>
+                            <a href="/MemberSignUp" class="btn btn-success bg-astral">Choose Plan</a>
+                        </td>
+                        <td class="icon-container-format">
+                            <p>$49/Month</p>
+                            <a href="/MemberSignUp" class="btn btn-success bg-astral">Choose Plan</a>
+                        </td>
+                        <td class="icon-container-format">
+                            <p>$79/Month</p>
+                            <a href="/MemberSignUp" class="btn btn-success bg-blaze">Get Full Access</a>
+                        </td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+@* Small screen table *@
+<div class="hide-small-study-space">
+    <div class="bg-astral text-white subject_container">
+        <h2 class="row_title">Membership Options</h2>
+
+        <div class="container membership-table-format bg-gallery">
+            @* Basic Features *@
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th class="icon-container-format">Basic</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>24/7 Access</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>On-Demand Tutoring at Hours</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Scheduled Sessions</td>
+                        <td class="icon-container-format">
+
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                            <p>2/Month</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Cost</td>
+                        <td class="icon-container-format">
+                            <p>$29/Month</p>
+
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <a href="/MemberSignUp" class="btn btn-success bg-astral mb-3">Choose Plan</a>
+
+            @* Standard Features *@
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th class="icon-container-format">Standard</th>
+                        <th></th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Basic Features</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Scheduled Sessions</td>
+                        <td class="icon-container-format">
+
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                            <p>4/Month</p>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Study Workshop Access</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Virtual Tutoring</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Cost</td>
+                        <td class="icon-container-format">
+                            <p>$49/Month</p>
+
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <a href="/MemberSignUp" class="btn btn-success bg-astral mb-3">Choose Plan</a>
+
+            @* Premium Features *@
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th class="icon-container-format">Premium</th>
+                        <th></th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Standard Features</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Scheduled Sessions</td>
+                        <td class="icon-container-format">
+
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                            <p>8/Month</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Priority Booking</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Full Access to Study Materials</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Cost</td>
+                        <td class="icon-container-format">
+                            <p>$79/Month</p>
+
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <a href="/MemberSignUp" class="btn btn-success bg-blaze mb-3">Get Full Access</a>
+
+        </div>
+    </div>
+</div>

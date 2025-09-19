@@ -1,0 +1,39 @@
+﻿@page
+@model WyckoffJoshuaSprint3.Pages.MemberSignUpModel
+@{
+}
+
+<h1 class="accout-text">Membership Sign Up</h1>
+
+@* A simple drop down menu to select new membership status. You said not to worry about payment, so this is simple. *@
+<div class="container">
+    <form method="post">
+        <div class="row mb-3">
+            <div class="offset-sm-4 col-sm-2 mylabels">
+                <label>Membership</label>
+            </div>
+            <div class="col-sm-3">
+
+                <select id="ddlMembershipStatus" name="MemberID" asp-for="MemberID" asp-items="@Model.listofmembertypes">
+                    <option value="0">--Select Membership--</option>
+                </select>
+            </div>
+            <div class="col-sm-3">
+            </div>
+        </div>
+
+
+        <div class="row mt-3">
+            <div class="col-sm-6 offset-sm-6">
+                <input asp-page-handler="UpdateStatus" type="submit" value="Sign Up" class="mt-4 btn btn-dark" />
+            </div>
+        </div>
+
+        <div class="row mt-4">
+            <div class="col-sm-9 offset-sm-3">
+                <label>@Model.Message</label>
+            </div>
+        </div>
+
+    </form>
+</div>

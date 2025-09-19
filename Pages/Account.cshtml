@@ -1,0 +1,248 @@
+﻿@page
+@model WyckoffJoshuaSprint3.Pages.AccountModel
+@{
+}
+
+<h1 class="accout-text">Account</h1>
+
+<div class="hide-large-study-space">
+    @* User Information *@
+    <div class="container mt-3">
+        <h2>User Information: </h2>
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Username</th>
+                    <th>First Name</th>
+                    <th>Last Name</th>
+                    <th>E-Mail</th>
+                    <th>Birth Date</th>
+                    <th>Membership</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>@Model.Username</td>
+                    <td>@Model.FirstName</td>
+                    <td>@Model.LastName</td>
+                    <td>@Model.UserEmail</td>
+                    <td>@Model.UserBirthDate</td>
+                    <td>@Model.MemberType</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    @* Parent Information (If applicable) *@
+    @if (Model.Parent != null)
+    {
+        <div class="container mt-3">
+            <h2>Parent Information: </h2>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>First Name</th>
+                        <th>Last Name</th>
+                        <th>E-Mail</th>
+                        <th>Birth Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>@Model.Parent.ParFirstName</td>
+                        <td>@Model.Parent.ParLastName</td>
+                        <td>@Model.Parent.ParEmail</td>
+                        <td>@Model.Parent.ParBirthDate</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    }
+
+    @* Scheduled Sessions *@
+    <div class="container mt-3">
+        <h2>Scheduled Sessions: </h2>
+
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Session ID</th>
+                    <th>Session Date</th>
+                    <th>Session Time</th>
+                    <th>Session Type</th>
+                    <th>Subject</th>
+                    <th>Instructor</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for (int i = 0; i < Model.ScheduledSessions.Count; i++)
+                {
+                    <tr>
+                        <td>@Model.ScheduledSessions[i].SessionID</td>
+                        <td>@Model.ScheduledSessions[i].SessionDate</td>
+                        <td>@Model.ScheduledSessions[i].SessionTime</td>
+                        <td>@Model.ScheduledSessions[i].SessionType</td>
+                        <td>@Model.ScheduledSessions[i].Subject</td>
+                        <td>@Model.ScheduledSessions[i].Instructor</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <div class="container account-button-align">
+        <form method="post">
+            <input asp-page-handler="SignOut" type="submit" value="Sign Out" class="mt-4 btn btn-dark" />
+        </form>
+    </div>
+</div>
+
+<div class="hide-small-study-space">
+    @* User Information *@
+    <div class="container mt-3">
+        <h2>User Information: </h2>
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Username</th>
+                    <th>First Name</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>@Model.Username</td>
+                    <td>@Model.FirstName</td>
+                </tr>
+            </tbody>
+        </table>
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Last Name</th>
+                    <th>E-Mail</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>@Model.LastName</td>
+                    <td>@Model.UserEmail</td>
+                </tr>
+            </tbody>
+        </table>
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Birth Date</th>
+                    <th>Membership</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>@Model.UserBirthDate</td>
+                    <td>@Model.MemberType</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    @* Parent Information (If applicable) *@
+    @if (Model.Parent != null)
+    {
+        <div class="container mt-3">
+            <h2>Parent Information: </h2>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>First Name</th>
+                        <th>Last Name</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>@Model.Parent.ParFirstName</td>
+                        <td>@Model.Parent.ParLastName</td>
+                    </tr>
+                </tbody>
+            </table>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>E-Mail</th>
+                        <th>Birth Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>@Model.Parent.ParEmail</td>
+                        <td>@Model.Parent.ParBirthDate</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    }
+
+    @* Scheduled Sessions; 
+            For loop displays all sessions
+    *@
+    <div class="container mt-3">
+        <h2>Scheduled Sessions: </h2>
+
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Session ID</th>
+                    <th>Session Date</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for (int i = 0; i < Model.ScheduledSessions.Count; i++)
+                {
+                    <tr>
+                        <td>@Model.ScheduledSessions[i].SessionID</td>
+                        <td>@Model.ScheduledSessions[i].SessionDate</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Session Time</th>
+                    <th>Session Type</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for (int i = 0; i < Model.ScheduledSessions.Count; i++)
+                {
+                    <tr>
+                        <td>@Model.ScheduledSessions[i].SessionTime</td>
+                        <td>@Model.ScheduledSessions[i].SessionType</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Subject</th>
+                    <th>Instructor</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for (int i = 0; i < Model.ScheduledSessions.Count; i++)
+                {
+                    <tr>
+                        <td>@Model.ScheduledSessions[i].Subject</td>
+                        <td>@Model.ScheduledSessions[i].Instructor</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <div class="container account-button-align">
+        <form method="post">
+            <input asp-page-handler="SignOut" type="submit" value="Sign Out" class="mt-4 btn btn-dark" />
+        </form>
+    </div>
+</div>

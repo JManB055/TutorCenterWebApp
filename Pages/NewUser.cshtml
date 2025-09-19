@@ -1,0 +1,114 @@
+﻿@page
+@model WyckoffJoshuaSprint3.Pages.NewUserModel
+@{
+}
+
+<h1 class="accout-text">Create an account with us!</h1>
+
+<div class="container">
+    <form method="post">
+        @* Username Text Box *@
+        <div class="row mb-3">
+            <div class="offset-sm-2 col-sm-2 mylabels">
+                <label>Username</label>
+            </div>
+            <div class="col-sm-4">
+                @* Give user a text box *@
+                <input asp-for="Username" type="text" class="w-100" />
+            </div>
+            <div class="col-sm-4">
+            </div>
+        </div>
+
+        @* First Name Text Box *@
+        <div class="row mb-3">
+            <div class="offset-sm-2 col-sm-2 mylabels">
+                <label>First Name</label>
+            </div>
+            <div class="col-sm-4">
+                @* Give user a text box *@
+                <input asp-for="FirstName" type="text" class="w-100" />
+            </div>
+            <div class="col-sm-4">
+            </div>
+        </div>
+
+        @* Last Name Text Box *@
+        <div class="row mb-3">
+            <div class="offset-sm-2 col-sm-2 mylabels">
+                <label>Last Name</label>
+            </div>
+            <div class="col-sm-4">
+                @* Give user a text box *@
+                <input asp-for="LastName" type="text" class="w-100" />
+            </div>
+            <div class="col-sm-4">
+            </div>
+        </div>
+
+        @* Email Text Box *@
+        <div class="row mb-3">
+            <div class="offset-sm-2 col-sm-2 mylabels">
+                <label>E-mail</label>
+            </div>
+            <div class="col-sm-4">
+                @* Give user a text box *@
+                <input asp-for="UserEmail" type="text" class="w-100" />
+            </div>
+            <div class="col-sm-4">
+            </div>
+        </div>
+
+        @* Phone Number Text Box *@
+        <div class="row mb-3">
+            <div class="offset-sm-2 col-sm-2 mylabels">
+                <label>Phone Number</label>
+            </div>
+            <div class="col-sm-4">
+                @* Give user a text box *@
+                <input asp-for="UserPhone" type="text" class="w-100" />
+            </div>
+            <div class="col-sm-4">
+            </div>
+        </div>
+
+        @* Birth Date date field *@
+        <div class="row mb-3">
+            <div class="offset-sm-2 col-sm-2 mylabels">
+                <label>Birth Date</label>
+            </div>
+            <div class="col-sm-4">
+                @* Give user a text box *@
+                <input asp-for="UserBirthDate" type="date" class="w-100" />
+            </div>
+            <div class="col-sm-4">
+            </div>
+        </div>
+
+        @* Password Field *@
+        <div class="row mb-3">
+            <div class="offset-sm-2 col-sm-2 mylabels">
+                <label>Password</label>
+            </div>
+            <div class="col-sm-4">
+                @* Give user a text box *@
+                <input asp-for="Password" type="password" class="w-100" />
+            </div>
+            <div class="col-sm-4">
+            </div>
+        </div>
+
+        <div class="row mb-3">
+            <div class="col-sm-8 offset-sm-4">
+                <input asp-page-handler="NewAccount" type="submit" value="Create Account" class="mt-4 btn btn-dark" />
+            </div>
+        </div>
+
+        <div class="row mb-3">
+            <div class="col-sm-9 offset-sm-3">
+                <label>@Model.Message</label>
+            </div>
+        </div>
+
+    </form>
+</div>

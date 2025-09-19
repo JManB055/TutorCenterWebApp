@@ -1,0 +1,131 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - WyckoffJoshuaSprint3</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/WyckoffJoshuaSprint3.styles.css" asp-append-version="true" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gallery">
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-astral border-bottom box-shadow">
+            <div class="container navbar-center-sm">
+                <button class="navbar-toggler navbar-center-sm" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon banner-logo-lg"></span>
+                    <img src="~/images/the learning loft banner.png" class="navbar-logo banner-logo-sm" />
+                </button>
+                <div class="navbar-align navbar-center-sm">
+                    <div class="navbar-collapse collapse">
+                        <ul class="navbar-nav flex-grow-1 center-navbar">
+                            <li class="nav-item align-navbar-buttons">
+                                <a class="nav-link text-white" asp-area="" asp-page="/Index">Home</a>
+                            </li>
+                            <li class="nav-item align-navbar-buttons">
+                                <a class="nav-link text-white" asp-area="" asp-page="/About">About Us</a>
+                            </li>
+                            <li class="nav-item align-navbar-buttons">
+                                <a class="nav-link text-white" asp-area="" asp-page="/Courses">Courses</a>
+                            </li>
+                            <li class="nav-item banner-logo-lg">
+                                @* <img src="~/images/the learning loft.png" class="navbar-logo bg-astral" /> *@
+                                @* <img src="~/images/the learning loft (1).png" class="navbar-logo" /> *@
+                                <a asp-page="/Index">
+                                    <img src="~/images/the learning loft banner.png" class="navbar-logo" />
+                                </a>
+                            </li>
+                            <li class="nav-item align-navbar-buttons">
+                                <a class="nav-link text-white" asp-area="" asp-page="/Membership">Memberships</a>
+                            </li>
+                            <li class="nav-item align-navbar-buttons">
+                                <a class="nav-link text-white" asp-area="" asp-page="/Services">Services</a>
+                            </li>
+                            @if (User.Identity.IsAuthenticated)
+                            {
+                                <li class="nav-item align-navbar-buttons">
+                                    <a class="nav-link text-white" asp-area="" asp-page="/Account">Account</a>
+                                </li>
+                            }
+                            @if (!User.Identity.IsAuthenticated)
+                            {
+                                <li class="nav-item align-navbar-buttons">
+                                    <a class="nav-link text-white" asp-area="" asp-page="/Login">Login</a>
+                                </li>
+                            }
+
+                        </ul>
+                    </div>
+                    
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container-flex">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top bg-astral text-white">
+        <div class="container mt-5">
+            <div class="footer-format">
+
+                <img src="~/images/the learning loft.png" class="footer-logo" />
+
+                <div>
+                    <p>
+                        123 Random Address Ave.
+                    </p>
+                    <p>
+                        Stillwater, Ok 74074
+                    </p>
+                    <p>
+                        United States
+                    </p>
+                </div>
+
+                <div>
+                    <h3>Follow Us!</h3>
+                    <div>
+                        <a>
+                            <img src="~/images/facebook.png" class="icon-format" />
+                        </a>
+
+                        <a>
+                            <img src="~/images/instagram.png" class="icon-format" />
+                        </a>
+                        <a>
+                            <img src="~/images/twitter.png" class="icon-format" />
+                        </a>
+                        <a>
+                            <img src="~/images/youtube.png" class="icon-format" />
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-format mt-5 mb-5">
+                <a class="text-white" href="/Index">Home</a>
+                <a class="text-white" href="/About">About Us</a>
+                <a class="text-white" href="/Courses">Courses</a>
+                <a class="text-white" href="/Membership">Membership</a>
+                <a class="text-white" href="/Services">Services</a>
+            </div>
+
+            &copy; 2024 - The Learning Loft - <a class="text-white" asp-area="" asp-page="/Privacy">Privacy</a>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

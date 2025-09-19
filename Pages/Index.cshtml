@@ -1,0 +1,709 @@
+﻿@page
+@model WyckoffJoshuaSprint3.Pages.IndexModel
+@{
+    ViewData["Title"] = "The Learning Loft";
+}
+
+@* Row 1: Title Banner *@
+<div class="row">
+    <div class="col-sm-12">
+        <div class="title_banner">
+            <div class="title_banner_text">
+                <h1>The Learning Loft</h1>
+            </div>
+        </div>
+    </div>
+</div>
+
+@* Row 2: Elavator Pitch *@
+<div class="elevator_row">
+    <div class="row">
+        <div class="col-sm-12">
+            <h2>Who we are: </h2>
+            <p>
+                Welcome to The Learning Loft, your ultimate study sanctuary!
+                Imagine a cozy, inviting space where learning meets comfort—complete with bean bags, couches, and dedicated study areas.
+                Our unique subscription model grants you 24/7 access to this environment, fostering collaboration and creativity.
+            </p>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-sm-6 mb-3">
+            <p>
+                Need help with a tricky homework question? Our on-demand tutors are just a request away during designated hours, ensuring you get the support you need, when you need it.
+                Plus, subscribers enjoy free one-on-one tutoring sessions, while non-subscribers can book at a fixed cost.
+            </p>
+
+            <a href="/Services" class="btn btn-success bg-blaze">Learn More</a>
+        </div>
+
+        <div class="col-sm-6 mb-3">
+            <p>
+                At The Learning Loft, we’re not just about studying; we’re about creating a community where every student can thrive.
+                Join us today and elevate your learning experience!
+            </p>
+
+            <a href="/Membership" class="btn btn-success bg-blaze">Join Now</a>
+        </div>
+    </div>
+</div>
+
+@* Row 3: Subjects *@
+<div class="bg-astral subject_container">
+    <h2 class="text-white row_title">Subjects:</h2>
+    <div class="subject_row">
+        @* Math Card *@
+        <div class="card bg-gallery mb-3" style="width:25em">
+            <img class="card-img-top" src="~/images/math_sample_pic.jpg" alt="Card image" />
+            <div class="card-img-overlay subject_title_container">
+                <h3 class="subject_title">Math</h3>
+            </div>
+            <div class="card-body">
+                <p>
+                    At The Learning Loft, our math tutors are passionate about helping students conquer even the most challenging concepts.
+                    Whether you're struggling with College Algebra, Calculus, Linear Algebra, or Discrete Mathematics, our certified and accredited tutors are here to provide personalized support.
+                    They'll break down complex topics into manageable steps, offer clear explanations, and help you develop a strong foundation in mathematical reasoning.
+                </p>
+            </div>
+            <div class="card-footer">
+                <a href="/Courses" class="btn btn-success bg-blaze">Learn More ></a>
+            </div>
+        </div>
+
+        @* English Card *@
+        <div class="card bg-gallery mb-3" style="width:25em">
+            <img class="card-img-top" src="~/images/english_sample_pic.jpg" alt="Card image" />
+            <div class="card-img-overlay subject_title_container">
+                <h3 class="subject_title">English</h3>
+            </div>
+            <div class="card-body">
+                <p>
+                    Struggling with grammar, writing, or reading comprehension? Our English tutors are here to guide you through the intricacies of the language.
+                    From essay writing and literature analysis to vocabulary building and grammar rules, our tutors will work with you to improve your communication skills and boost your confidence in English.
+                </p>
+            </div>
+            <div class="card-footer">
+                <a href="/Courses" class="btn btn-success bg-blaze">Learn More ></a>
+            </div>
+        </div>
+
+        @* Technology Card *@
+        <div class="card bg-gallery mb-3" style="width:25em">
+            <img class="card-img-top" src="~/images/technology_sample_pic.jpg" alt="Card image" />
+            <div class="card-img-overlay subject_title_container">
+                <h3 class="subject_title">Technology</h3>
+            </div>
+            <div class="card-body">
+                <p>
+                    The world is increasingly digital, and The Learning Loft recognizes the importance of tech skills.
+                    Our certified tutors can assist you with a range of topics, including coding, software applications, computer hardware, and cybersecurity.
+                    Whether you're a beginner or need help with advanced concepts, our tutors will provide the support you need to succeed in the digital age.
+                </p>
+
+                @* <a href="/Courses" class="btn btn-success bg-blaze">Learn More ></a> *@
+            </div>
+            <div class="card-footer">
+                <a href="/Courses" class="btn btn-success bg-blaze">Learn More ></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+@* Row 4: Study Spaces *@
+
+<div class="hide-large-study-space">
+    <h2 class="row_title">Our Study Spaces</h2>
+
+    @* Open Spaces *@
+    <div class="study-spaces-container">
+        <div class="study-spaces-columns">
+            <h3>Open Spaces:</h3>
+            <p>
+                Step into The Learning Loft's expansive open space and discover a haven for focused study and collaborative learning.
+                This airy, light-filled area boasts a mix of hard and soft seating options to suit every preference.
+                Settle into a comfortable armchair for solo study, or gather with classmates around a spacious table for group projects.
+                The open space is a hub of activity, fostering a sense of community and encouraging interaction among students.
+            </p>
+        </div>
+
+        @* Carosel *@
+        <div class="study-spaces-columns">
+            <div id="openSpace" class="carousel slide spaces_carousel_images" data-bs-ride="carousel">
+
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#openSpace" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#openSpace" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#openSpace" data-bs-slide-to="2"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="~/images/open_space1.jpg" alt="Open Space Image" class="d-block spaces_carousel_images">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="~/images/open_space2.jpg" alt="Open Space Image" class="d-block spaces_carousel_images">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="~/images/open_space3.jpg" alt="Open Space Image" class="d-block spaces_carousel_images">
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#openSpace" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#openSpace" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    @* Study Rooms *@
+    <div class="study-spaces-container">
+        @* Carosel *@
+        <div class="study-spaces-columns">
+            <div id="studyRooms" class="carousel slide spaces_carousel_images" data-bs-ride="carousel">
+
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#studyRooms" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#studyRooms" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#studyRooms" data-bs-slide-to="2"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="~/images/personal_space1.jpg" alt="Open Space Image" class="d-block spaces_carousel_images">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="~/images/personal_space2.jpg" alt="Open Space Image" class="d-block spaces_carousel_images">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="~/images/personal_space3.jpg" alt="Open Space Image" class="d-block spaces_carousel_images">
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#studyRooms" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#studyRooms" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+
+        <div class="study-spaces-columns">
+            <h3>Study Rooms:</h3>
+            <p>
+                Need a quiet space to concentrate? Our Study Rooms, located downstairs, provide a tranquil escape from the hustle and bustle.
+                These private rooms are available on a first-come, first-served basis, ensuring you have a dedicated space to focus on your studies without distractions.
+                Each Study Room is equipped with comfortable seating, ample desk space, and adequate lighting to create the ideal environment for focused learning.
+            </p>
+        </div>
+    </div>
+
+    @* Group Spaces *@
+    <div class="study-spaces-container">
+        <div class="study-spaces-columns">
+            <h3>Group Spaces:</h3>
+            <p>
+                For collaborative projects and group study sessions, our dedicated Group Study Rooms offer a welcoming and productive setting.
+                These rooms are equipped with whiteboards, comfortable seating, and ample space for group discussions and brainstorming sessions.
+                Reserve your Group Study Room in advance to ensure availability for your team's next study session.
+            </p>
+        </div>
+
+        @* Carosel *@
+        <div class="study-spaces-columns">
+            <div id="groupSpaces" class="carousel slide spaces_carousel_images" data-bs-ride="carousel">
+
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#groupSpaces" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#groupSpaces" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#groupSpaces" data-bs-slide-to="2"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="~/images/group_space3.jpg" alt="Open Space Image" class="d-block spaces_carousel_images">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="~/images/group_space2.jpg" alt="Open Space Image" class="d-block spaces_carousel_images">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="~/images/group_space1.jpg" alt="Open Space Image" class="d-block spaces_carousel_images">
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#groupSpaces" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#groupSpaces" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="hide-small-study-space">
+    <h2 class="row_title">Our Study Spaces</h2>
+
+    @* Open Spaces *@
+    <div class="study-spaces-container">
+
+
+        @* Carosel *@
+        <div class="study-spaces-columns">
+            <div id="openSpace" class="carousel slide spaces_carousel_images" data-bs-ride="carousel">
+
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#openSpace" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#openSpace" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#openSpace" data-bs-slide-to="2"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="~/images/open_space1.jpg" alt="Open Space Image" class="d-block spaces_carousel_images">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="~/images/open_space2.jpg" alt="Open Space Image" class="d-block spaces_carousel_images">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="~/images/open_space3.jpg" alt="Open Space Image" class="d-block spaces_carousel_images">
+                    </div>
+                </div>
+
+                <div class="overlay">
+                    <h3>Open Spaces:</h3>
+                    <p>
+                        Step into The Learning Loft's expansive open space and discover a haven for focused study and collaborative learning.
+                        This airy, light-filled area boasts a mix of hard and soft seating options to suit every preference.
+                        Settle into a comfortable armchair for solo study, or gather with classmates around a spacious table for group projects.
+                        The open space is a hub of activity, fostering a sense of community and encouraging interaction among students.
+                    </p>
+                </div>
+
+
+            </div>
+        </div>
+
+
+        @* Study Rooms *@
+        <div class="study-spaces-container">
+            @* Carosel *@
+            <div class="study-spaces-columns">
+                <div id="studyRooms" class="carousel slide spaces_carousel_images" data-bs-ride="carousel">
+
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#studyRooms" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#studyRooms" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#studyRooms" data-bs-slide-to="2"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="~/images/personal_space1.jpg" alt="Open Space Image" class="d-block spaces_carousel_images">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="~/images/personal_space2.jpg" alt="Open Space Image" class="d-block spaces_carousel_images">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="~/images/personal_space3.jpg" alt="Open Space Image" class="d-block spaces_carousel_images">
+                        </div>
+                    </div>
+                    <div class="overlay">
+                        <h3>Study Rooms:</h3>
+                        <p>
+                            Need a quiet space to concentrate? Our Study Rooms, located downstairs, provide a tranquil escape from the hustle and bustle.
+                            These private rooms are available on a first-come, first-served basis, ensuring you have a dedicated space to focus on your studies without distractions.
+                            Each Study Room is equipped with comfortable seating, ample desk space, and adequate lighting to create the ideal environment for focused learning.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        @* Group Spaces *@
+        <div class="study-spaces-container">
+            @* Carosel *@
+            <div class="study-spaces-columns">
+                <div id="groupSpaces" class="carousel slide spaces_carousel_images" data-bs-ride="carousel">
+
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#groupSpaces" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#groupSpaces" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#groupSpaces" data-bs-slide-to="2"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="~/images/group_space3.jpg" alt="Open Space Image" class="d-block spaces_carousel_images">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="~/images/group_space2.jpg" alt="Open Space Image" class="d-block spaces_carousel_images">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="~/images/group_space1.jpg" alt="Open Space Image" class="d-block spaces_carousel_images">
+                        </div>
+                    </div>
+
+                    <div class="overlay">
+                        <h3>Group Spaces:</h3>
+                        <p>
+                            For collaborative projects and group study sessions, our dedicated Group Study Rooms offer a welcoming and productive setting.
+                            These rooms are equipped with whiteboards, comfortable seating, and ample space for group discussions and brainstorming sessions.
+                            Reserve your Group Study Room in advance to ensure availability for your team's next study session.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@* Row 5: Membership Options *@
+<div class="hide-large-study-space">
+    <div class="bg-astral text-white subject_container">
+        <h2 class="row_title">Membership Options</h2>
+
+        <div class="container membership-table-format bg-gallery">
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th></th>
+                        <th class="icon-container-format">Basic</th>
+                        <th class="icon-container-format">Standard</th>
+                        <th class="icon-container-format">Premium</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>24/7 Access</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>On-Demand Tutoring at Hours</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Scheduled Sessions</td>
+                        <td class="icon-container-format">
+
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                            <p>2/Month</p>
+                        </td>
+                        <td class="icon-container-format">
+
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                            <p>4/Month</p>
+                        </td>
+                        <td class="icon-container-format">
+
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                            <p>8/Month</p>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Study Workshop Access</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/cross.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Virtual Tutoring</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/cross.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Priority Booking</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/cross.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/cross.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Full Access to Study Materials</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/cross.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/cross.png" class="icon-format" />
+                        </td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Cost</td>
+                        <td class="icon-container-format">
+                            <p>$29/Month</p>
+                            <a href="/MemberSignUp" class="btn btn-success bg-astral">Choose Plan</a>
+                        </td>
+                        <td class="icon-container-format">
+                            <p>$49/Month</p>
+                            <a href="/MemberSignUp" class="btn btn-success bg-astral">Choose Plan</a>
+                        </td>
+                        <td class="icon-container-format">
+                            <p>$79/Month</p>
+                            <a href="/MemberSignUp" class="btn btn-success bg-blaze">Get Full Access</a>
+                        </td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<div class="hide-small-study-space">
+    <div class="bg-astral text-white subject_container">
+        <h2 class="row_title">Membership Options</h2>
+
+        <div class="container membership-table-format bg-gallery">
+            @* Basic Features *@
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th class="icon-container-format">Basic</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>24/7 Access</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>On-Demand Tutoring at Hours</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Scheduled Sessions</td>
+                        <td class="icon-container-format">
+
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                            <p>2/Month</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Cost</td>
+                        <td class="icon-container-format">
+                            <p>$29/Month</p>
+                            
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <a href="/MemberSignUp" class="btn btn-success bg-astral mb-3">Choose Plan</a>
+
+            @* Standard Features *@
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th class="icon-container-format">Standard</th>
+                        <th></th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Basic Features</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Scheduled Sessions</td>
+                        <td class="icon-container-format">
+
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                            <p>4/Month</p>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Study Workshop Access</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Virtual Tutoring</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Cost</td>
+                        <td class="icon-container-format">
+                            <p>$49/Month</p>
+                            
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <a href="/MemberSignUp" class="btn btn-success bg-astral mb-3">Choose Plan</a>
+
+            @* Premium Features *@
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th class="icon-container-format">Premium</th>
+                        <th></th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Standard Features</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Scheduled Sessions</td>
+                        <td class="icon-container-format">
+
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                            <p>8/Month</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Priority Booking</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Full Access to Study Materials</td>
+                        <td class="icon-container-format">
+                            <img src="~/images/check-mark.png" class="icon-format" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Cost</td>
+                        <td class="icon-container-format">
+                            <p>$79/Month</p>
+                            
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <a href="/MemberSignUp" class="btn btn-success bg-blaze mb-3">Get Full Access</a>
+
+        </div>
+    </div>
+</div>
+
+@* Row 6: Other Services *@
+<div class="container">
+    <h2 class="row_title">Other Services</h2>
+
+    @* Drop-In Session Row *@
+    <div class="row">
+        <div class="col-sm-4 sercives-button-column">
+            <a href="/Services" class="btn btn-success bg-blaze services-buttons">Drop-In Session</a>
+        </div>
+        <div class="col-sm-8 services-text-column">
+            <p>
+                Need a quick answer or some extra guidance? Our Drop-In Sessions are perfect for students seeking immediate support.
+                Drop-in anytime during our open hours for a quick study boost.
+            </p>
+        </div>
+    </div>
+
+    @* Exam Prep Row *@
+    <div class="row">
+        <div class="col-sm-4 sercives-button-column">
+            <a href="/Services" class="btn btn-success bg-blaze services-buttons">Examp Prep</a>
+        </div>
+        <div class="col-sm-8 services-text-column">
+            <p>
+                Ace your exams with confidence!
+                Our Exam Prep sessions provide targeted support for specific exams, helping you master key concepts and practice essential skills.
+            </p>
+        </div>
+    </div>
+
+    @* Workshop Row *@
+    <div class="row">
+        <div class="col-sm-4 sercives-button-column">
+            <a href="/Services" class="btn btn-success bg-blaze services-buttons">Workshops</a>
+        </div>
+        <div class="col-sm-8 services-text-column">
+            <p>
+                Enhance your academic skills and gain valuable insights with our interactive Workshops.
+                Join us for a workshop and equip yourself with the tools for success.
+            </p>
+        </div>
+    </div>
+
+    @* Study Materials Row *@
+    <div class="row">
+        <div class="col-sm-4 sercives-button-column">
+            <a href="/Services" class="btn btn-success bg-blaze services-buttons">Study Materials</a>
+        </div>
+        <div class="col-sm-8 services-text-column">
+            <p>
+                Access a wealth of resources to support your learning journey.
+                Our collection of Study Materials includes practice problems, sample exams, and helpful guides for a variety of subjects.
+            </p>
+        </div>
+    </div>
+</div>

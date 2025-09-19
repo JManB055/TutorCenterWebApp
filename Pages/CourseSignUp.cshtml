@@ -1,0 +1,112 @@
+﻿@page
+@model WyckoffJoshuaSprint3.Pages.CourseSignUpModel
+@{
+}
+
+
+<h1 class="accout-text">Session Sign Up</h1>
+
+<div class="container">
+    <form method="post">
+        <div class="row mb-3">
+            @* Session Date *@
+            <div class="offset-sm-2 col-sm-2 mylabels">
+                <label>Session Date</label>
+            </div>
+            <div class="col-sm-4">
+
+                @* Give the user a dropdown list *@
+
+                <input asp-for="SessionDate" type="date" class="w-100" />
+            </div>
+            <div class="col-sm-4">
+            </div>
+        </div>
+
+        @* Session Time *@
+        <div class="row mb-3">
+            <div class="offset-sm-2 col-sm-2 mylabels">
+                <label>Session Time</label>
+            </div>
+            <div class="col-sm-4">
+
+                @* Give the user a dropdown list *@
+
+                <input asp-for="SessionTime" type="time" class="w-100" />
+            </div>
+            <div class="col-sm-4">
+            </div>
+        </div>
+
+        @* Session Type *@
+        <div class="row mb-3">
+            <div class="offset-sm-2 col-sm-2 mylabels">
+                <label>Session Type</label>
+            </div>
+            <div class="col-sm-4">
+
+                @* Give the user a dropdown list *@
+
+                <select id="ddlSessionType" name="SessTypeID" asp-for="SessTypeID" asp-items="@Model.listofsessiontypes">
+                    <option value="0">--Select Session Type--</option>
+                </select>
+            </div>
+            <div class="col-sm-4">
+            </div>
+        </div>
+
+        @* Session Subject *@
+        <div class="row mb-3">
+            <div class="offset-sm-2 col-sm-2 mylabels">
+                <label>Subject</label>
+            </div>
+            <div class="col-sm-4">
+
+                @* Give the user a dropdown list *@
+                @* asp-items accepts SelectListItem objects only *@
+                @* The name and the asp-for need to reference the names on the table the record is added to, not the TypeMasterFa23 table. *@
+
+                <select id="ddlSessionSubject" name="SubID" asp-for="SubID" asp-items="@Model.listofsubjects">
+                    <option value="0">--Select Subject--</option>
+                </select>
+            </div>
+            <div class="col-sm-4">
+            </div>
+        </div>
+
+        @* Session Instructor *@
+        <div class="row mb-3">
+            <div class="offset-sm-2 col-sm-2 mylabels">
+                <label>Instructor</label>
+            </div>
+            <div class="col-sm-4">
+
+                @* Give the user a dropdown list *@
+                @* asp-items accepts SelectListItem objects only *@
+                @* The name and the asp-for need to reference the names on the table the record is added to, not the TypeMasterFa23 table. *@
+
+                <select id="ddlInstructors" name="InstID" asp-for="InstID" asp-items="@Model.listofinstructors">
+                    <option value="0">--Select Instructor--</option>
+                </select>
+            </div>
+            <div class="col-sm-4">
+            </div>
+        </div>
+
+
+        <div class="row mt-3">
+            <div class="col-sm-8 offset-sm-4">
+                <input asp-page-handler="ScheduleSession" type="submit" value="Schedule Session" class="mt-4 btn btn-dark" />
+            </div>
+        </div>
+
+        <div class="row mt-4">
+            <div class="col-sm-9 offset-sm-3">
+                @* Add a label element to show any messages on the page to the user *@
+                @* This is the only time you are allowed to use inline styling *@
+                <label>@Model.Message</label>
+            </div>
+        </div>
+
+    </form>
+</div>

@@ -1,0 +1,72 @@
+﻿@page
+@model WyckoffJoshuaSprint3.Pages.ParentSignUpModel
+@{
+}
+
+<h1 class="accout-text">Enter Parent Info</h1>
+
+<div class="container">
+    <form method="post">
+        @* First Name Text Entry *@
+        <div class="row mb-3">
+            <div class="offset-sm-2 col-sm-2 mylabels">
+                <label>Parent First Name</label>
+            </div>
+            <div class="col-sm-4">
+                <input asp-for="ParFirstName" type="text" class="w-100" />
+            </div>
+            <div class="col-sm-4">
+            </div>
+        </div>
+
+        @* Last Name Text Entry *@
+        <div class="row mb-3">
+            <div class="offset-sm-2 col-sm-2 mylabels">
+                <label>Parent Last Name</label>
+            </div>
+            <div class="col-sm-4">
+                <input asp-for="ParLastName" type="text" class="w-100" />
+            </div>
+            <div class="col-sm-4">
+            </div>
+        </div>
+
+        @* Email Text Entry *@
+        <div class="row mb-3">
+            <div class="offset-sm-2 col-sm-2 mylabels">
+                <label>Parent Email</label>
+            </div>
+            <div class="col-sm-4">
+                <input asp-for="ParEmail" type="text" class="w-100" />
+            </div>
+            <div class="col-sm-4">
+            </div>
+        </div>
+
+        @* Birth Date Date field*@
+        <div class="row mb-3">
+            <div class="offset-sm-2 col-sm-2 mylabels">
+                <label>Parent Birth Date</label>
+            </div>
+            <div class="col-sm-4">
+                <input asp-for="ParBirthDate" type="date" class="w-100" />
+            </div>
+            <div class="col-sm-4">
+            </div>
+        </div>
+
+        @* Submit button *@
+        <div class="row mb-3">
+            <div class="col-sm-8 offset-sm-4">
+                <input asp-page-handler="NewAccount" type="submit" value="Create Account" class="mt-4 btn btn-dark" />
+            </div>
+        </div>
+
+        <div class="row mb-3">
+            <div class="col-sm-9 offset-sm-3">
+                <label>@Model.Message</label>
+            </div>
+        </div>
+
+    </form>
+</div>
